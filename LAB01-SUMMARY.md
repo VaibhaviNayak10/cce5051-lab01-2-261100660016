@@ -18,13 +18,23 @@ How to fill this in
 ## Step 1 · Commits that tell a story
 
 **`git log --oneline` after step 1:**
+ git log --oneline
+62faff1 (HEAD -> main, origin/main, origin/HEAD) chore: ignore env files
+9811503 feat(events): add the open source sprint The cloud club asked for the sprint to be listed.
+fd58ebd fix(events): correct the hackathon title
+0edc691 Initial commit
 
-```text
-TODO
-```
 
 **`git diff` and `git diff --staged` both showed something different. In your own words, what does each one compare?**
-TODO
+- git diff compares the working directory with the staging area (index). It shows changes that have been made but not yet staged using git add.
+
+- git diff --staged compares the staging area with the latest commit (HEAD). It shows changes that have been staged using git add but not yet committed.
+ ## Step 1 · Commits that tell a story
+ 
+ **`git log --oneline` after step 1:**
+
+
+
 
 ## Step 2 · A commit hook the whole team shares
 
